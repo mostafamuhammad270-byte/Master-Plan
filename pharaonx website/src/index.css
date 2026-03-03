@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+@import "tailwindcss";
+
+.partners-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.mask-edges {
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
